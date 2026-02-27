@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  p {
+    margin: 0px;
+  }
+  p button {
+    font-size: 50px;
+    color: white;
+    background: black;
+    border-radius: 10px;
+    margin: 5px;
+    transition: 0.25s;
+  }
+
+  p button:hover {
+    color: gray;
+    box-shadow: 0px 0px 10px black;
+  }
+  
+  .css-result {
+    font-size: 60px;
+    border-top: 2px solid black;
+    margin: 30px;
+  }
+</style>
+<body>
+  <p>
+    <button onclick="calculator += '1'; ">1</button>
+    <button onclick="calculator += '2'; ">2</button>
+    <button onclick="calculator += '3'; ">3</button>
+  </p>
+
+  <p>
+    <button onclick="calculator += '4'; ">4</button>
+    <button onclick="calculator += '5'; ">5</button>
+    <button onclick="calculator += '6'; ">6</button>
+  </p>
+
+  <p style="margin: 0px 0px 10px 0px;">
+    <button onclick="calculator += '7'; ">7</button>
+    <button onclick="calculator += '8'; ">8</button>
+    <button onclick="calculator += '9'; ">9</button>
+  </p>
+
+  <p>
+    <button onclick="calculator += '0'; ">0</button>
+  </p>
+
+  <p>
+    <button onclick="calculator += ' - '; ">-</button>
+    <button onclick="calculator += ' / '; ">/</button>
+    <button onclick="calculator += ' + '; ">+</button>
+    <button onclick="calculator = eval(calculator); 
+    document.querySelector('.js-result').innerHTML = calculator; console.log(calculator); calculator = ''; ">=</button>
+  </p>
+  <P>
+    <button onclick="calculator = ''; document.querySelector('.js-result').innerHTML = 0; ">Reset</button>
+  </P>
+
+    <p class="js-result css-result">0</p>
+
+  <script>
+
+    let calculator = '';
+
+  </script>
+  <script src="./helloENGLISHcourse.js"></script>
+</body>
+</html>
